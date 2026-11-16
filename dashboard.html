@@ -1,63 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Studio Dashboard</title>
-  </head>
-  <body>
-    <h2>Studio Dashboard</h2>
-    <hr />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-    <h3>PIXELVAULT</h3>
+  <title>Studio Dashboard | PIXELVAULT</title>
 
-    <p><a href="dashboard.html">Dashboard</a></p>
-    <p><a href="my-events.html">My Events</a></p>
-    <p><a href="create-event.html">Create Event</a></p>
-    <p><a href="upload-photos.html">Upload Photos</a></p>
-    <p><a href="clients.html">Clients</a></p>
-    <p><a href="studio-profile.html">Studio Profile</a></p>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Dashboard page heading */
+    .dashboard-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
 
-    <hr />
+    .dashboard-heading h1 {
+      margin: 0 0 5px;
+    }
 
-    <h2>Overview</h2>
+    /* Statistics layout */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
 
-    <table>
-      <tr>
-        <th>12 Events</th>
-        <th>1,240 Photos</th>
-        <th>8 Clients</th>
-      </tr>
-    </table>
+    .stat-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+    }
 
-    <br />
+    .stat-number {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0;
+    }
 
-    <h3>Recent event galleries</h3>
+    .stat-label {
+      color: var(--muted);
+      margin: 6px 0 0;
+    }
 
-    <table>
-      <tr>
-        <th>Image</th>
-        <th>Event Name</th>
-        <th>Action</th>
-      </tr>
+    /* Recent events section */
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
 
-      <tr>
-        <td>Image</td>
-        <td>Aarav &amp; Maya</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
+    .section-heading h2 {
+      margin: 0;
+    }
 
-      <tr>
-        <td>Image</td>
-        <td>Birthday Celebration</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
+    /* Event image placeholder */
+    .event-thumbnail {
+      width: 90px;
+      height: 65px;
+      min-height: 65px;
+    }
 
-      <tr>
-        <td>Image</td>
-        <td>Graduation Ceremony</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
-    </table>
-  </body>
+    /* Responsive dashboard */
+    @media (max-width: 650px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="app-header">
+    <div class="brand">PIXELVAULT</div>
+    <p>Studio Management Dashboard</p>
+  </header>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a href="dashboard.html" aria-current="page">
+      Dashboard
+    </a>
+
+    <a href="my-events.html">
+      My Events
+    </a>
+
+    <a href="create-event.html">
+      Create Event
+    </a>
+
+    <a href="upload-photos.html">
+      Upload Photos
+    </a>
+
+    <a href="clients.html">
+      Clients
+    </a>
+
+    <a href="studio-profile.html">
+      Studio Profile
+    </a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- DASHBOARD HEADING -->
+    <section class="dashboard-heading">
+      <div>
+        <h1>Studio Overview</h1>
+        <p class="muted">
+          Manage your events, photos, and clients.
+        </p>
+      </div>
+
+      <a href="create-event.html" class="btn">
+        + Create Event
+      </a>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats-grid" aria-label="Studio statistics">
+
+      <div class="stat-card">
+        <p class="stat-number">12</p>
+        <p class="stat-label">Total Events</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="stat-number" style="color: #0f766e;">
+          1,240
+        </p>
+        <p class="stat-label">Total Photos</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="stat-number">8</p>
+        <p class="stat-label">Total Clients</p>
+      </div>
+
+    </section>
+
+    <!-- RECENT EVENT GALLERIES -->
+    <section class="panel">
+
+      <div class="section-heading">
+        <h2>Recent Event Galleries</h2>
+
+        <a href="my-events.html"
+           class="btn btn-secondary">
+          View All Events
+        </a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Image</th>
+              <th scope="col">Event Name</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>
+                <div class="placeholder event-thumbnail">
+                  Image
+                </div>
+              </td>
+
+              <td>Aarav &amp; Maya</td>
+
+              <td>
+                <a href="view-edit-event.html"
+                   class="btn btn-secondary">
+                  View / Edit
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="placeholder event-thumbnail">
+                  Image
+                </div>
+              </td>
+
+              <td>Birthday Celebration</td>
+
+              <td>
+                <a href="view-edit-event.html"
+                   class="btn btn-secondary">
+                  View / Edit
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="placeholder event-thumbnail">
+                  Image
+                </div>
+              </td>
+
+              <td>Graduation Ceremony</td>
+
+              <td>
+                <a href="view-edit-event.html"
+                   class="btn btn-secondary">
+                  View / Edit
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 PIXELVAULT. All rights reserved.</p>
+  </footer>
+
+</body>
 </html>

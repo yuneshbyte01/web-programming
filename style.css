@@ -1,0 +1,238 @@
+/* 1. GLOBAL VARIABLES */
+:root {
+  --navy: #172b4d;
+  --blue: #2563eb;
+  --light: #f4f7fc;
+  --border: #dce4f0;
+  --muted: #64748b;
+}
+
+/* 2. GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* 3. BODY */
+body {
+  margin: 0;
+  background: var(--light);
+  color: #1e293b;
+  font: 16px/1.6 Arial, sans-serif;
+}
+
+/* 4. LINKS */
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 5. HEADINGS */
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+/* 6. HEADER */
+.app-header {
+  background: var(--navy);
+  color: white;
+  padding: 20px max(20px, calc((100vw - 1080px) / 2));
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.app-header p {
+  margin: 3px 0 0;
+  color: #cbd5e1;
+}
+
+/* 7. NAVIGATION */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: white;
+  padding: 12px max(20px, calc((100vw - 1080px) / 2));
+  border-bottom: 1px solid var(--border);
+}
+
+.nav a {
+  padding: 7px 12px;
+  border-radius: 8px;
+  color: #334155;
+}
+
+.nav a:hover,
+.nav a[aria-current="page"] {
+  background: #e8efff;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+/* 8. MAIN CONTAINER */
+.container {
+  max-width: 1080px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+/* 9. REUSABLE PANELS / CARDS */
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 16px #172b4d08;
+}
+
+/* 10. MUTED TEXT */
+.muted {
+  color: var(--muted);
+}
+
+/* 11. REUSABLE BUTTON */
+.btn {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  background: var(--blue);
+  color: white;
+  font: 600 14px Arial, sans-serif;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+  color: white;
+  text-decoration: none;
+}
+
+/* 12. SECONDARY BUTTON */
+.btn-secondary {
+  background: #e9efff;
+  color: #1d4ed8;
+}
+
+.btn-secondary:hover {
+  background: #dbe7ff;
+  color: #1e40af;
+}
+
+/* 13. TABLE WRAPPER */
+.table-wrap {
+  overflow-x: auto;
+}
+
+/* 14. TABLES */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: #f8faff;
+  color: #334155;
+}
+
+/* 15. FORM LABELS */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* 16. FORM INPUTS */
+input,
+textarea,
+select {
+  font: inherit;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+}
+
+/* 17. INPUT FOCUS */
+input:focus,
+textarea:focus {
+  outline: 2px solid #93c5fd;
+  border-color: var(--blue);
+}
+
+/* 18. FORM FIELD SPACING */
+.form-field {
+  margin-bottom: 18px;
+}
+
+/* 19. FOOTER */
+.site-footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* 20. IMAGE PLACEHOLDERS */
+.placeholder {
+  background: #e9eff6;
+  border: 1px dashed #94a3b8;
+  color: #475569;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  font-size: 14px;
+}
+
+/* 21. RESPONSIVE STYLING */
+@media (max-width: 600px) {
+
+  .container {
+    margin: 18px auto;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .nav {
+    gap: 2px;
+  }
+
+  .nav a {
+    padding: 7px 9px;
+  }
+
+  th, td {
+    padding: 9px;
+  }
+}

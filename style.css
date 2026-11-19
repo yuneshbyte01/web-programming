@@ -1,4 +1,5 @@
-/* 1. GLOBAL VARIABLES */
+
+/* GLOBAL */
 :root {
   --navy: #172b4d;
   --blue: #2563eb;
@@ -7,12 +8,10 @@
   --muted: #64748b;
 }
 
-/* 2. GLOBAL RESET */
 * {
   box-sizing: border-box;
 }
 
-/* 3. BODY */
 body {
   margin: 0;
   background: var(--light);
@@ -20,7 +19,6 @@ body {
   font: 16px/1.6 Arial, sans-serif;
 }
 
-/* 4. LINKS */
 a {
   color: var(--blue);
   text-decoration: none;
@@ -30,28 +28,22 @@ a:hover {
   text-decoration: underline;
 }
 
-/* 5. HEADINGS */
-h1, h2, h3 {
+h1, h2 {
   line-height: 1.25;
 }
 
-h1 {
-  font-size: 1.8rem;
-}
-
-h2 {
-  font-size: 1.4rem;
-}
-
-h3 {
-  font-size: 1.1rem;
-}
-
-/* 6. HEADER */
+/* HEADER */
 .app-header {
   background: var(--navy);
   color: white;
-  padding: 20px max(20px, calc((100vw - 1080px) / 2));
+  padding: 16px 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
 }
 
 .brand {
@@ -63,63 +55,141 @@ h3 {
 .app-header p {
   margin: 3px 0 0;
   color: #cbd5e1;
+  font-size: 0.85rem;
 }
 
-/* 7. NAVIGATION */
-.nav {
+/* Hamburger SVG icon */
+.menu-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.menu-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Hamburger button */
+.mobile-menu summary {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  background: white;
-  padding: 12px max(20px, calc((100vw - 1080px) / 2));
-  border-bottom: 1px solid var(--border);
-}
-
-.nav a {
-  padding: 7px 12px;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff40;
   border-radius: 8px;
-  color: #334155;
+  cursor: pointer;
+  list-style: none;
 }
 
-.nav a:hover,
-.nav a[aria-current="page"] {
+.mobile-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Keyboard accessibility */
+.mobile-menu summary:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* MOBILE HAMBURGER MENU */
+.mobile-menu {
+  position: relative;
+}
+
+.mobile-menu summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff40;
+  border-radius: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.mobile-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.hamburger-icon {
+  width: 22px;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+}
+
+.mobile-menu nav {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: min(280px, calc(100vw - 40px));
+  padding: 10px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 6px 20px #172b4d20;
+  z-index: 10;
+}
+
+.mobile-menu nav a {
+  display: block;
+  padding: 10px 12px;
+  color: #334155;
+  border-radius: 8px;
+}
+
+/* DESKTOP NAVIGATION */
+.desktop-nav {
+  display: none;
+}
+
+.mobile-menu nav a:hover,
+.mobile-menu nav a[aria-current="page"],
+.desktop-nav a:hover,
+.desktop-nav a[aria-current="page"] {
   background: #e8efff;
   color: #1d4ed8;
   text-decoration: none;
 }
 
-/* 8. MAIN CONTAINER */
+/* MAIN CONTAINER */
 .container {
   max-width: 1080px;
-  margin: 32px auto;
-  padding: 0 20px;
+  margin: 18px auto;
+  padding: 0 16px;
 }
 
-/* 9. REUSABLE PANELS / CARDS */
-.panel {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 24px;
-  margin-bottom: 22px;
-  box-shadow: 0 4px 16px #172b4d08;
+/* DASHBOARD HEADING */
+.dashboard-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
 }
 
-/* 10. MUTED TEXT */
+.dashboard-heading h1 {
+  margin: 0 0 5px;
+  font-size: 1.6rem;
+}
+
 .muted {
   color: var(--muted);
 }
 
-/* 11. REUSABLE BUTTON */
+/* BUTTONS */
 .btn {
   display: inline-block;
-  border: 0;
-  border-radius: 8px;
   padding: 10px 16px;
+  border-radius: 8px;
   background: var(--blue);
   color: white;
-  font: 600 14px Arial, sans-serif;
-  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
   text-align: center;
 }
 
@@ -129,7 +199,6 @@ h3 {
   text-decoration: none;
 }
 
-/* 12. SECONDARY BUTTON */
 .btn-secondary {
   background: #e9efff;
   color: #1d4ed8;
@@ -140,20 +209,74 @@ h3 {
   color: #1e40af;
 }
 
-/* 13. TABLE WRAPPER */
+/* STATISTICS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+}
+
+.stat-number {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.photos-count {
+  color: #0f766e;
+}
+
+.stat-label {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+/* RECENT EVENTS PANEL */
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 16px #172b4d08;
+}
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+/* TABLE */
 .table-wrap {
   overflow-x: auto;
 }
 
-/* 14. TABLES */
 table {
   width: 100%;
+  min-width: 420px;
   border-collapse: collapse;
 }
 
 th, td {
+  padding: 9px;
   text-align: left;
-  padding: 14px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -162,77 +285,125 @@ th {
   color: #334155;
 }
 
-/* 15. FORM LABELS */
-label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 6px;
-}
-
-/* 16. FORM INPUTS */
-input,
-textarea,
-select {
-  font: inherit;
-  width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  background: white;
-}
-
-/* 17. INPUT FOCUS */
-input:focus,
-textarea:focus {
-  outline: 2px solid #93c5fd;
-  border-color: var(--blue);
-}
-
-/* 18. FORM FIELD SPACING */
-.form-field {
-  margin-bottom: 18px;
-}
-
-/* 19. FOOTER */
-.site-footer {
-  text-align: center;
-  padding: 24px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-/* 20. IMAGE PLACEHOLDERS */
+/* EVENT PLACEHOLDERS */
 .placeholder {
-  background: #e9eff6;
-  border: 1px dashed #94a3b8;
-  color: #475569;
-  border-radius: 10px;
   display: grid;
   place-items: center;
-  min-height: 100px;
+  background: #e9eff6;
+  border: 1px dashed #94a3b8;
+  border-radius: 10px;
+  color: #475569;
   font-size: 14px;
 }
 
-/* 21. RESPONSIVE STYLING */
-@media (max-width: 600px) {
+.event-thumbnail {
+  width: 70px;
+  height: 55px;
+}
 
+/* FOOTER */
+.site-footer {
+  padding: 24px 16px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
+
+/* TABLET: 600px+ */
+@media (min-width: 600px) {
   .container {
-    margin: 18px auto;
+    margin: 28px auto;
+    padding: 0 20px;
+  }
+
+  .dashboard-heading,
+  .section-heading {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .stat-card {
+    padding: 22px;
   }
 
   .panel {
-    padding: 16px;
+    padding: 24px;
   }
 
-  .nav {
-    gap: 2px;
-  }
-
-  .nav a {
-    padding: 7px 9px;
+  table {
+    min-width: 0;
   }
 
   th, td {
-    padding: 9px;
+    padding: 14px;
+  }
+}
+
+/* DESKTOP: 768px+ */
+@media (min-width: 768px) {
+  .app-header {
+    padding: 20px max(
+      20px,
+      calc((100vw - 1080px) / 2)
+    );
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  .desktop-nav {
+    display: block;
+    background: white;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 1080px;
+    margin: auto;
+    padding: 12px 0;
+  }
+
+  .desktop-nav a {
+    padding: 7px 12px;
+    border-radius: 8px;
+    color: #334155;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 1.8rem;
+  }
+
+  .container {
+    margin: 32px auto;
+  }
+}
+
+/* LARGE DESKTOP: 992px+ */
+@media (min-width: 992px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .stat-card {
+    padding: 24px;
+  }
+
+  .stat-number {
+    font-size: 32px;
+  }
+
+  .event-thumbnail {
+    width: 90px;
+    height: 65px;
   }
 }

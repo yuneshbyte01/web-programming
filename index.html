@@ -3,38 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery</title>
-    <style> 
-        .gallery {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-evenly;
-            max-width: 1280px;
+    <title>Responsive Grid Layout</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: repeat(12, 1fr);
+            gap: 10px;
+            padding: 10px;
+            border: #000000 1px solid;
         }
-        .gallery img {
-            margin: 10px;
-            border-radius: 8px;
+
+        .container div {
+            border: 1px solid #000000;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
         }
+
+        .header {
+            grid-column: 1 / span 12;
+            grid-row: 1 / span 1;
+            background-color: limegreen;
+        }
+
+        .sidebar1 {
+            grid-column: 1 / span 2;
+            grid-row: 2 / span 10;
+            background-color: lightblue;
+        }
+
+        .main-content {
+            grid-column: 3 / span 8;
+            grid-row: 2 / span 10;
+            background-color: yellow;
+        }
+
+        .ad {
+            grid-column: 11 / span 2;
+            grid-row: 2 / span 5;
+            background-color: red;
+        }
+
+        .sidebar2 {
+            grid-column: 11 / span 2;
+            grid-row: 7 / span 5;
+            background-color: mintcream;
+        }
+
+        .footer {
+            grid-column: 1 / span 12;
+            grid-row: 12 / span 1;
+            background-color: orange;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(6, 1fr);
+                grid-template-rows: repeat(12, 1fr);
+            }
+
+            .header {
+                grid-column: 1 / span 6;
+                grid-row: 1 / span 1;
+            }
+
+            .sidebar1 {
+                grid-column: 1 / span 6;
+                grid-row: 2 / span 1;
+            }
+
+            .main-content {
+                grid-column: 1 / span 6;
+                grid-row: 3 / span 8;
+            }
+
+            .ad {
+                grid-column: 1 / span 6;
+                grid-row: 11 / span 1;
+            }
+
+            .sidebar2 {
+                grid-column: 1 / span 6;
+                grid-row: 12 / span 1;
+            }
+
+            .footer {
+                grid-column: 1 / span 6;
+                grid-row: 13 / span 1;
+            }
+        }
+
     </style>
 </head>
+
 <body>
-    <div class="gallery">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 1">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 2">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 3">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 4">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 5">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 6">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 7">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 8">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 9">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 10">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 11">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 12">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 13">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 14">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 15">
-        <img src="https://www.lightstalking.com/wp-content/uploads/backlit-beach-color-258109-4.jpg" width="300px" height="300px" alt="Image 16">
+
+    <div class="container">
+
+        <div class="header">Header</div>
+
+        <div class="sidebar1">Sidebar</div>
+
+        <div class="main-content">Main Content</div>
+
+        <div class="ad">Ad</div>
+
+        <div class="sidebar2">Sidebar 2</div>
+
+        <div class="footer">Footer</div>
+
     </div>
+
 </body>
 </html>

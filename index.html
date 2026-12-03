@@ -1,120 +1,228 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Grid Layout</title>
-
-    <style>
-        .container {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            grid-template-rows: repeat(12, 1fr);
-            gap: 10px;
-            padding: 10px;
-            border: #000000 1px solid;
-        }
-
-        .container div {
-            border: 1px solid #000000;
-            padding: 20px;
-            text-align: center;
-            font-size: 24px;
-        }
-
-        .header {
-            grid-column: 1 / span 12;
-            grid-row: 1 / span 1;
-            background-color: limegreen;
-        }
-
-        .sidebar1 {
-            grid-column: 1 / span 2;
-            grid-row: 2 / span 10;
-            background-color: lightblue;
-        }
-
-        .main-content {
-            grid-column: 3 / span 8;
-            grid-row: 2 / span 10;
-            background-color: yellow;
-        }
-
-        .ad {
-            grid-column: 11 / span 2;
-            grid-row: 2 / span 5;
-            background-color: red;
-        }
-
-        .sidebar2 {
-            grid-column: 11 / span 2;
-            grid-row: 7 / span 5;
-            background-color: mintcream;
-        }
-
-        .footer {
-            grid-column: 1 / span 12;
-            grid-row: 12 / span 1;
-            background-color: orange;
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                grid-template-columns: repeat(6, 1fr);
-                grid-template-rows: repeat(12, 1fr);
-            }
-
-            .header {
-                grid-column: 1 / span 6;
-                grid-row: 1 / span 1;
-            }
-
-            .sidebar1 {
-                grid-column: 1 / span 6;
-                grid-row: 2 / span 1;
-            }
-
-            .main-content {
-                grid-column: 1 / span 6;
-                grid-row: 3 / span 8;
-            }
-
-            .ad {
-                grid-column: 1 / span 6;
-                grid-row: 11 / span 1;
-            }
-
-            .sidebar2 {
-                grid-column: 1 / span 6;
-                grid-row: 12 / span 1;
-            }
-
-            .footer {
-                grid-column: 1 / span 6;
-                grid-row: 13 / span 1;
-            }
-        }
-
-    </style>
-</head>
-
-<body>
-
-    <div class="container">
-
-        <div class="header">Header</div>
-
-        <div class="sidebar1">Sidebar</div>
-
-        <div class="main-content">Main Content</div>
-
-        <div class="ad">Ad</div>
-
-        <div class="sidebar2">Sidebar 2</div>
-
-        <div class="footer">Footer</div>
-
-    </div>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Home | Paper &amp; Pen</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip" href="#main"> Skip to content </a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          paper
+          <span> &amp; </span>
+          pen
+          <small> STUDY ESSENTIALS </small>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="index.html"> Home </a>
+          <a href="index.html#products"> Products </a>
+          <a href="index.html#about"> About </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <div>
+            <p class="eyebrow">THE STUDY COLLECTION / 01</p>
+            <h1>
+              Make room for
+              <br />
+              better ideas.
+            </h1>
+            <p>
+              Beautiful, practical stationery for your notes, plans and everyday
+              learning.
+            </p>
+            <a class="button" href="#products">
+              Explore collection
+              <span aria-hidden="true"> → </span>
+            </a>
+          </div>
+          <div class="hero-art">
+            <img
+              alt="Illustrated notebook from our collection"
+              height="240"
+              src="images/notebook.svg"
+              width="320"
+            />
+            <span> 01 / THE EVERYDAY NOTEBOOK </span>
+          </div>
+        </div>
+      </section>
+      <section class="wrap catalog" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CURATED FOR STUDENTS</p>
+            <h2>Study essentials</h2>
+          </div>
+          <p>05 products · Prices in NPR</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <a href="products/notebook.html">
+              <img
+                alt="Illustration of Everyday Notebook"
+                height="240"
+                src="images/notebook.svg"
+                width="320"
+              />
+            </a>
+            <div class="card-content">
+              <h3>
+                <a href="products/notebook.html"> Everyday Notebook </a>
+              </h3>
+              <p>A5 ruled notebook with a durable cover.</p>
+              <div class="card-bottom">
+                <strong> NPR 450 </strong>
+                <a
+                  aria-label="View details for Everyday Notebook"
+                  class="detail-link"
+                  href="products/notebook.html"
+                >
+                  View details
+                  <span aria-hidden="true"> → </span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a href="products/pen.html">
+              <img
+                alt="Illustration of Precision Pen Set"
+                height="240"
+                src="images/pen.svg"
+                width="320"
+              />
+            </a>
+            <div class="card-content">
+              <h3>
+                <a href="products/pen.html"> Precision Pen Set </a>
+              </h3>
+              <p>Four smooth-writing gel pens for daily notes.</p>
+              <div class="card-bottom">
+                <strong> NPR 350 </strong>
+                <a
+                  aria-label="View details for Precision Pen Set"
+                  class="detail-link"
+                  href="products/pen.html"
+                >
+                  View details
+                  <span aria-hidden="true"> → </span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a href="products/planner.html">
+              <img
+                alt="Illustration of Weekly Desk Planner"
+                height="240"
+                src="images/planner.svg"
+                width="320"
+              />
+            </a>
+            <div class="card-content">
+              <h3>
+                <a href="products/planner.html"> Weekly Desk Planner </a>
+              </h3>
+              <p>A simple undated planner for organizing your week.</p>
+              <div class="card-bottom">
+                <strong> NPR 650 </strong>
+                <a
+                  aria-label="View details for Weekly Desk Planner"
+                  class="detail-link"
+                  href="products/planner.html"
+                >
+                  View details
+                  <span aria-hidden="true"> → </span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a href="products/highlighters.html">
+              <img
+                alt="Illustration of Pastel Highlighters"
+                height="240"
+                src="images/highlighters.svg"
+                width="320"
+              />
+            </a>
+            <div class="card-content">
+              <h3>
+                <a href="products/highlighters.html"> Pastel Highlighters </a>
+              </h3>
+              <p>Five gentle pastel colors for highlighting key ideas.</p>
+              <div class="card-bottom">
+                <strong> NPR 520 </strong>
+                <a
+                  aria-label="View details for Pastel Highlighters"
+                  class="detail-link"
+                  href="products/highlighters.html"
+                >
+                  View details
+                  <span aria-hidden="true"> → </span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a href="products/pouch.html">
+              <img
+                alt="Illustration of Canvas Pencil Pouch"
+                height="240"
+                src="images/pouch.svg"
+                width="320"
+              />
+            </a>
+            <div class="card-content">
+              <h3>
+                <a href="products/pouch.html"> Canvas Pencil Pouch </a>
+              </h3>
+              <p>A compact canvas pouch for pens and accessories.</p>
+              <div class="card-bottom">
+                <strong> NPR 750 </strong>
+                <a
+                  aria-label="View details for Canvas Pencil Pouch"
+                  class="detail-link"
+                  href="products/pouch.html"
+                >
+                  View details
+                  <span aria-hidden="true"> → </span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="about" id="about">
+        <div class="wrap">
+          <p class="eyebrow">OUR APPROACH</p>
+          <h2>Simple tools. Clearer thinking.</h2>
+          <p>
+            Paper &amp; Pen is a fictional stationery store created to
+            demonstrate semantic HTML, reusable CSS, and responsive web page
+            layouts. Browse our sample collection to discover the details of
+            each product.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <strong> Paper &amp; Pen </strong>
+          <p>Thoughtful tools for everyday learning.</p>
+        </div>
+        <div>
+          <p>PRG 230 · Week 5 academic project</p>
+          <p>© 2026 Paper &amp; Pen · Demo store</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

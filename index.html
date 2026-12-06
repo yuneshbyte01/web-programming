@@ -1,66 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
-    <title>Studio Dashboard</title>
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information Form</title>
+</head>
+<body>
+    <h1>Personal Information Form</h1>
 
-    <div class="container-fluid bg-primary p-3 text-white">
-        <h3 class="h3">PIXELVAULT</h3>
+    <form action="submit_form.php" method="POST">
+        <fieldset>
+            <legend>General Information</legend>
 
-        <a href="dashboard.html" class="text-white">Dashboard</a>
-        <a href="my-events.html" class="text-white">My Events</a>
-        <a href="create-event.html" class="text-white">Create Event</a>
-        <a href="upload-photos.html" class="text-white">Upload Photos</a>
-        <a href="clients.html" class="text-white">Clients</a>
-        <a href="studio-profile.html" class="text-white">Studio Profile</a>
-    </div>
+            <label for="first-name">First Name:</label><br>
+            <input type="text" id="first-name" name="first-name" required>
+            <br><br>
 
-    <hr/>
+            <label for="middle-name">Middle Name:</label><br>
+            <input type="text" id="middle-name" name="middle-name">
+            <br><br>
 
-    <h2 class="h2">Overview</h2>
+            <label for="last-name">Last Name:</label><br>
+            <input type="text" id="last-name" name="last-name" required>
+            <br><br>
 
-    <table class="table table-bordered">
-      <tr>
-        <th class="h3">12 Events</th>
-        <th class="h3">1,240 Photos</th>
-        <th class="h3">8 Clients</th>
-      </tr>
-    </table>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
 
-    <br/>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
 
-    <h3 class="h3">Recent event galleries</h3>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
 
-    <table class="table table-bordered">
-      <tr>
-        <th>Image</th>
-        <th>Event Name</th>
-        <th>Action</th>
-      </tr>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            <br><br>
 
-      <tr>
-        <td>Image</td>
-        <td>Aarav &amp; Maya</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
+            <label for="marital-status">Marital Status:</label><br>
+            <select id="marital-status" name="marital-status">
+                <option value="">Select Status</option>
+                <option value="single">Single</option>
+                <option value="married">Married</option>
+                <option value="other">Other</option>
+            </select>
+            <br><br>
 
-      <tr>
-        <td>Image</td>
-        <td>Birthday Celebration</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
+            <label for="blood-group">Blood Group:</label><br>
+            <select id="blood-group" name="blood-group">
+                <option value="">Select Blood Group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+            </select>
+            <br><br>
 
-      <tr>
-        <td>Image</td>
-        <td>Graduation Ceremony</td>
-        <td><a href="view-edit-event.html">View / Edit</a></td>
-      </tr>
-    </table>
-  </body>
+            <label for="occupation">Occupation:</label><br>
+            <input type="text" id="occupation" name="occupation">
+        </fieldset>
+
+        <hr>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <label for="alternate-phone">Alternate Phone Number:</label><br>
+            <input type="tel" id="alternate-phone" name="alternate-phone">
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="facebook">Facebook Handle:</label><br>
+            <input type="text" id="facebook" name="facebook">
+            <br><br>
+
+            <label for="instagram">Instagram Handle:</label><br>
+            <input type="text" id="instagram" name="instagram">
+            <br><br>
+
+            <label for="twitter">Twitter / X Handle:</label><br>
+            <input type="text" id="twitter" name="twitter">
+            <br><br>
+
+            <label for="linkedin">LinkedIn Profile:</label><br>
+            <input type="url" id="linkedin" name="linkedin">
+        </fieldset>
+
+        <hr>
+
+        <fieldset>
+            <legend>Address Information</legend>
+
+            <fieldset>
+                <legend>Permanent Address</legend>
+
+                <label for="permanent-province">Province:</label><br>
+                <input type="text" id="permanent-province" name="permanent-province">
+                <br><br>
+
+                <label for="permanent-district">District:</label><br>
+                <input type="text" id="permanent-district" name="permanent-district">
+                <br><br>
+
+                <label for="permanent-municipality">Municipality:</label><br>
+                <input type="text" id="permanent-municipality" name="permanent-municipality">
+                <br><br>
+
+                <label for="permanent-ward">Ward Number:</label><br>
+                <input type="number" id="permanent-ward" name="permanent-ward" min="1">
+                <br><br>
+
+                <label for="permanent-street">Street / Tole:</label><br>
+                <input type="text" id="permanent-street" name="permanent-street">
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Temporary Address</legend>
+
+                <label for="temporary-province">Province:</label><br>
+                <input type="text" id="temporary-province" name="temporary-province">
+                <br><br>
+
+                <label for="temporary-district">District:</label><br>
+                <input type="text" id="temporary-district" name="temporary-district">
+                <br><br>
+
+                <label for="temporary-municipality">Municipality:</label><br>
+                <input type="text" id="temporary-municipality" name="temporary-municipality">
+                <br><br>
+
+                <label for="temporary-ward">Ward Number:</label><br>
+                <input type="number" id="temporary-ward" name="temporary-ward" min="1">
+                <br><br>
+
+                <label for="temporary-street">Street / Tole:</label><br>
+                <input type="text" id="temporary-street" name="temporary-street">
+            </fieldset>
+        </fieldset>
+
+        <hr>
+
+        <fieldset>
+            <legend>Banking Information</legend>
+
+            <label for="bank-name">Bank Name:</label><br>
+            <input type="text" id="bank-name" name="bank-name">
+            <br><br>
+
+            <label for="account-holder">Account Holder Name:</label><br>
+            <input type="text" id="account-holder" name="account-holder">
+            <br><br>
+
+            <label for="account-number">Account Number:</label><br>
+            <input type="text" id="account-number" name="account-number">
+            <br><br>
+
+            <label for="branch-name">Branch Name:</label><br>
+            <input type="text" id="branch-name" name="branch-name">
+            <br><br>
+
+            <label for="account-type">Account Type:</label><br>
+            <select id="account-type" name="account-type">
+                <option value="">Select Account Type</option>
+                <option value="savings">Savings Account</option>
+                <option value="current">Current Account</option>
+                <option value="other">Other</option>
+            </select>
+        </fieldset>
+
+        <hr>
+
+        <input type="checkbox" id="declaration" name="declaration" required>
+        <label for="declaration">
+            I declare that all the information provided is correct.
+        </label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
 </html>

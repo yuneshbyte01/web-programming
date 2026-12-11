@@ -1,0 +1,1 @@
+44 HTML files checked. All local href/src/action paths resolve. All Bootstrap target IDs resolve. No inline styles or custom scripts. No duplicate IDs or missing H1 in static check. Browser rendering and network downloads not tested.

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "1.0.0",
+  "designSystem": {
+    "name": "PixelVault Design System",
+    "version": "1.0",
+    "tagline": "Capture. Organize. Deliver.",
+    "direction": "Hybrid Premium",
+    "personality": [
+      "professional",
+      "cinematic",
+      "elegant",
+      "modern"
+    ],
+    "brandMark": {
+      "icon": "bi-aperture",
+      "wordmark": "PixelVault",
+      "dark": {
+        "icon": "text-warning",
+        "pixel": "text-white",
+        "vault": "text-warning"
+      },
+      "light": {
+        "icon": "text-dark",
+        "wordmark": "text-dark"
+      }
+    }
+  },
+  "constraints": {
+    "html5": true,
+    "bootstrapCss": "5.3.x (pin one release across pages)",
+    "bootstrapJs": "Official Bootstrap bundle only; declarative data-bs-* attributes",
+    "bootstrapIcons": true,
+    "customCss": false,
+    "inlineStyles": false,
+    "customJavaScript": false,
+    "inlineScripts": false,
+    "backend": false,
+    "api": false,
+    "database": false,
+    "localStorage": false,
+    "authentication": false,
+    "data": "Hardcoded in HTML",
+    "internalNavigation": "Relative HTML hyperlinks",
+    "forms": "Demonstration only; no data storage or delivery"
+  },
+  "colors": {
+    "brand": {
+      "obsidian": {
+        "hex": "#212529",
+        "bootstrapToken": "dark",
+        "usage": "Navigation, hero, footer"
+      },
+      "golden_yellow": {
+        "hex": "#FFC107",
+        "bootstrapToken": "warning",
+        "usage": "Primary actions, accents"
+      },
+      "pure_white": {
+        "hex": "#FFFFFF",
+        "bootstrapToken": "white",
+        "usage": "Cards, gallery surfaces"
+      },
+      "soft_gray": {
+        "hex": "#F8F9FA",
+        "bootstrapToken": "light",
+        "usage": "Workspace background"
+      },
+      "slate_gray": {
+        "hex": "#6C757D",
+        "bootstrapToken": "secondary",
+        "usage": "Secondary information"
+      },
+      "deep_black": {
+        "hex": "#000000",
+        "bootstrapToken": "black",
+        "usage": "Cinematic section contrast"
+      }
+    },
+    "functional": {
+      "success": "#198754",
+      "danger": "#DC3545",
+      "info": "#0DCAF0",
+      "warning": "#FFC107"
+    },
+    "contrastRule": "Use text-dark on bg-warning; avoid warning text on white."
+  },
+  "typography": {
+    "fontFamily": "Bootstrap default system font stack",
+    "styles": {
+      "hero_heading": {
+        "classes": "display-1 fw-bold",
+        "sample": "Capture every moment."
+      },
+      "page_heading": {
+        "classes": "display-5 fw-semibold",
+        "sample": "Your photography workspace"
+      },
+      "section_heading": {
+        "classes": "h3 fw-bold",
+        "sample": "Recent projects"
+      },
+      "card_heading": {
+        "classes": "h5 fw-semibold",
+        "sample": "Wedding ceremony"
+      },
+      "body": {
+        "classes": "fs-6",
+        "sample": "Organize and deliver beautiful galleries."
+      },
+      "lead": {
+        "classes": "lead",
+        "sample": "Photography made simple."
+      },
+      "metadata": {
+        "classes": "small text-body-secondary",
+        "sample": "Updated December 2026"
+      },
+      "label": {
+        "classes": "small fw-semibold text-uppercase",
+        "sample": "PROJECT DETAILS"
+      }
+    }
+  },
+  "buttons": {
+    "primary": "btn btn-warning",
+    "secondary": "btn btn-dark",
+    "outline": "btn btn-outline-secondary",
+    "on_dark": "btn btn-outline-light",
+    "destructive": "btn btn-outline-danger",
+    "large_cta": "btn btn-warning btn-lg",
+    "table_action": "btn btn-sm btn-outline-dark"
+  },
+  "layouts": {
+    "public": {
+      "theme": "dark cinematic",
+      "background": "bg-dark text-light",
+      "sectionAlternate": "bg-black text-light",
+      "container": "container",
+      "navigation": "navbar navbar-expand-lg bg-dark sticky-top",
+      "navigationAttributes": {
+        "data-bs-theme": "dark"
+      },
+      "pages": [
+        "Home",
+        "Features",
+        "Gallery Showcase",
+        "About Us",
+        "Contact Us",
+        "Studio Registration"
+      ],
+      "primaryAction": "Explore Studio",
+      "secondaryAction": "View Galleries"
+    },
+    "studio": {
+      "theme": "light professional",
+      "background": "bg-light",
+      "container": "container-fluid",
+      "sidebar": "offcanvas-lg offcanvas-start bg-dark text-white",
+      "activeLink": "nav-link bg-warning text-dark",
+      "pages": [
+        "Dashboard",
+        "Projects",
+        "Project Details",
+        "Galleries",
+        "Gallery Details",
+        "Clients",
+        "Bookings",
+        "Settings"
+      ]
+    },
+    "client": {
+      "theme": "minimal editorial",
+      "background": "bg-white",
+      "container": "container",
+      "pages": [
+        "Client Projects",
+        "Project Details",
+        "Photo Gallery"
+      ],
+      "navigation": "navbar navbar-expand-lg bg-white border-bottom"
+    }
+  },
+  "components": {
+    "projectCard": "card h-100 shadow-sm rounded-3 overflow-hidden",
+    "statCard": "card h-100 shadow-sm rounded-3",
+    "galleryCard": "card h-100 rounded-3 overflow-hidden",
+    "badge": {
+      "delivered": "text-bg-success",
+      "editing": "text-bg-warning",
+      "scheduled": "text-bg-info",
+      "draft": "text-bg-secondary"
+    },
+    "forms": {
+      "input": "form-control",
+      "label": "form-label fw-semibold",
+      "select": "form-select",
+      "checkbox": "form-check-input",
+      "checkboxLabel": "form-check-label",
+      "layout": "row g-3",
+      "registrationFields": [
+        "First name",
+        "Last name",
+        "Studio name",
+        "Email address",
+        "Photography category",
+        "Terms agreement"
+      ],
+      "validation": "Native HTML constraints only; no real submission or registration."
+    },
+    "tables": {
+      "wrapper": "table-responsive",
+      "table": "table table-hover align-middle",
+      "head": "table-light",
+      "headerScope": "col"
+    },
+    "navigation": "navbar navbar-expand-lg",
+    "sidebar": "offcanvas-lg offcanvas-start",
+    "interactive": [
+      "collapse",
+      "offcanvas",
+      "modal",
+      "dropdown",
+      "carousel",
+      "accordion",
+      "tabs"
+    ],
+    "excluded": [
+      "tooltips",
+      "popovers",
+      "custom search/filter logic",
+      "live CRUD",
+      "clipboard scripting"
+    ]
+  },
+  "icons": {
+    "brand": "bi-aperture",
+    "dashboard": "bi-speedometer2",
+    "projects": "bi-folder",
+    "galleries": "bi-images",
+    "photos": "bi-camera",
+    "clients": "bi-people",
+    "bookings": "bi-calendar-event",
+    "settings": "bi-gear",
+    "download": "bi-download",
+    "share": "bi-share",
+    "edit": "bi-pencil",
+    "delete": "bi-trash",
+    "view": "bi-eye",
+    "search": "bi-search",
+    "create": "bi-plus-circle",
+    "menu": "bi-list",
+    "back": "bi-arrow-left",
+    "next": "bi-arrow-right"
+  },
+  "images": {
+    "hero": "16:9",
+    "projectCover": "16:9",
+    "galleryCover": "4:3",
+    "photoThumbnail": "1:1",
+    "profile": "1:1",
+    "fullPreview": "original",
+    "utilities": [
+      "ratio ratio-16x9",
+      "ratio ratio-4x3",
+      "ratio ratio-1x1",
+      "img-fluid",
+      "object-fit-cover",
+      "w-100",
+      "rounded"
+    ],
+    "assetPolicy": "Local photographs with appropriate rights; meaningful alt text; decorative images use empty alt."
+  },
+  "spacing": {
+    "baseRemPixels": 16,
+    "scalePx": {
+      "0": 0,
+      "1": 4,
+      "2": 8,
+      "3": 16,
+      "4": 24,
+      "5": 48
+    },
+    "section": "py-5",
+    "card": "p-3 or p-4",
+    "grid": "g-4",
+    "componentGap": "gap-3",
+    "corner": "rounded-3",
+    "largePanel": "rounded-4",
+    "shadow": "shadow-sm"
+  },
+  "responsive": {
+    "breakpointsMinPx": {
+      "xs": 0,
+      "sm": 576,
+      "md": 768,
+      "lg": 992,
+      "xl": 1200,
+      "xxl": 1400
+    },
+    "projectGrid": "row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4",
+    "sidebar": "offcanvas-lg",
+    "tables": "table-responsive",
+    "image": "img-fluid"
+  },
+  "accessibility": [
+    "Semantic headings and landmarks; one primary h1 per page.",
+    "Meaningful alt text for content photographs; empty alt for decorative images.",
+    "Visible form labels and associated id/for attributes.",
+    "Keyboard-accessible links and buttons; preserve native focus styles.",
+    "Use text labels alongside status colors; yellow buttons use dark text.",
+    "Avoid yellow text on white and gray text on dark; check actual contrast.",
+    "Use aria-current for current page and accessible names for icon-only actions.",
+    "Disable or clearly label nonfunctional demo controls; never imply actual saving."
+  ],
+  "scope": {
+    "proposedPageCount": 17,
+    "hierarchy": [
+      "Studio",
+      "Projects",
+      "Galleries",
+      "Photographs"
+    ],
+    "registration": "Retained for PRG 230 Week 7; no login or account creation."
+  },
+  "implementationNotes": [
+    "Use Bootstrap classes directly in static HTML; this JSON is documentation, not runtime data.",
+    "All samples and statistics are illustrative hardcoded data.",
+    "No custom CSS or JavaScript needed; built-in Bootstrap interactions only.",
+    "PDF illustrations are schematic, not browser-rendered or final photo assets."
+  ]
+}

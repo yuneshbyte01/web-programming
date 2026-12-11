@@ -1,0 +1,167 @@
+{
+  "project": "PixelVault",
+  "license": "https://www.pexels.com/license/",
+  "note": "Source photo pages were found; CDN candidate URLs could not be downloaded or tested in this environment. Use as demo stock images, not as claims of original work. This catalog is a development reference only.",
+  "images": [
+    {
+      "category": "studio",
+      "filename": "hero-camera.jpg",
+      "localPath": "assets/images/studio/hero-camera.jpg",
+      "photoId": 19354140,
+      "source": "https://www.pexels.com/photo/camera-in-a-studio-19354140/",
+      "downloadCandidate": "https://images.pexels.com/photos/19354140/pexels-photo-19354140.jpeg?auto=compress&cs=tinysrgb&w=1920"
+    },
+    {
+      "category": "studio",
+      "filename": "photographer-at-work.jpg",
+      "localPath": "assets/images/studio/photographer-at-work.jpg",
+      "photoId": 19481474,
+      "source": "https://www.pexels.com/photo/man-holding-a-professional-camera-and-a-lens-19481474/",
+      "downloadCandidate": "https://images.pexels.com/photos/19481474/pexels-photo-19481474.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "studio",
+      "filename": "studio-equipment.jpg",
+      "localPath": "assets/images/studio/studio-equipment.jpg",
+      "photoId": 34010691,
+      "source": "https://www.pexels.com/photo/professional-photography-equipment-arrangement-34010691/",
+      "downloadCandidate": "https://images.pexels.com/photos/34010691/pexels-photo-34010691.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "studio",
+      "filename": "studio-lighting.jpg",
+      "localPath": "assets/images/studio/studio-lighting.jpg",
+      "photoId": 17094508,
+      "source": "https://www.pexels.com/photo/photographer-working-with-camera-and-studio-light-17094508/",
+      "downloadCandidate": "https://images.pexels.com/photos/17094508/pexels-photo-17094508.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "weddings",
+      "filename": "wedding-cover.jpg",
+      "localPath": "assets/images/weddings/wedding-cover.jpg",
+      "photoId": 36248939,
+      "source": "https://www.pexels.com/photo/traditional-indian-wedding-couple-portrait-36248939/",
+      "downloadCandidate": "https://images.pexels.com/photos/36248939/pexels-photo-36248939.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "weddings",
+      "filename": "wedding-portrait.jpg",
+      "localPath": "assets/images/weddings/wedding-portrait.jpg",
+      "photoId": 36098374,
+      "source": "https://www.pexels.com/photo/traditional-indian-wedding-couple-portrait-outdoors-36098374/",
+      "downloadCandidate": "https://images.pexels.com/photos/36098374/pexels-photo-36098374.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "weddings",
+      "filename": "wedding-ceremony.jpg",
+      "localPath": "assets/images/weddings/wedding-ceremony.jpg",
+      "photoId": 31002342,
+      "source": "https://www.pexels.com/photo/joyful-indian-wedding-ceremony-with-bride-and-groom-31002342/",
+      "downloadCandidate": "https://images.pexels.com/photos/31002342/pexels-photo-31002342.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "weddings",
+      "filename": "wedding-rings.jpg",
+      "localPath": "assets/images/weddings/wedding-rings.jpg",
+      "photoId": 14144664,
+      "source": "https://www.pexels.com/photo/close-up-of-bride-putting-the-ring-on-the-grooms-finger-14144664/",
+      "downloadCandidate": "https://images.pexels.com/photos/14144664/pexels-photo-14144664.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "events",
+      "filename": "conference-cover.jpg",
+      "localPath": "assets/images/events/conference-cover.jpg",
+      "photoId": 35335992,
+      "source": "https://www.pexels.com/photo/professional-conference-with-audience-listening-to-speaker-35335992/",
+      "downloadCandidate": "https://images.pexels.com/photos/35335992/pexels-photo-35335992.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "events",
+      "filename": "conference-speaker.jpg",
+      "localPath": "assets/images/events/conference-speaker.jpg",
+      "photoId": 29708259,
+      "source": "https://www.pexels.com/photo/speaker-on-stage-at-conference-event-29708259/",
+      "downloadCandidate": "https://images.pexels.com/photos/29708259/pexels-photo-29708259.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "events",
+      "filename": "conference-networking.jpg",
+      "localPath": "assets/images/events/conference-networking.jpg",
+      "photoId": 8761554,
+      "source": "https://www.pexels.com/photo/a-businesswoman-talking-to-a-speaker-at-a-business-conference-8761554/",
+      "downloadCandidate": "https://images.pexels.com/photos/8761554/pexels-photo-8761554.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "events",
+      "filename": "conference-audience.jpg",
+      "localPath": "assets/images/events/conference-audience.jpg",
+      "photoId": 38786013,
+      "source": "https://www.pexels.com/photo/audience-watching-a-speaker-at-a-conference-38786013/",
+      "downloadCandidate": "https://images.pexels.com/photos/38786013/pexels-photo-38786013.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "fashion",
+      "filename": "fashion-cover.jpg",
+      "localPath": "assets/images/fashion/fashion-cover.jpg",
+      "photoId": 13808617,
+      "source": "https://www.pexels.com/photo/fashion-model-during-a-photo-shoot-in-a-dark-studio-13808617/",
+      "downloadCandidate": "https://images.pexels.com/photos/13808617/pexels-photo-13808617.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "fashion",
+      "filename": "monochrome-portrait.jpg",
+      "localPath": "assets/images/fashion/monochrome-portrait.jpg",
+      "photoId": 20446138,
+      "source": "https://www.pexels.com/photo/black-and-white-studio-shot-of-a-fashionable-woman-20446138/",
+      "downloadCandidate": "https://images.pexels.com/photos/20446138/pexels-photo-20446138.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "fashion",
+      "filename": "editorial-portrait.jpg",
+      "localPath": "assets/images/fashion/editorial-portrait.jpg",
+      "photoId": 31248943,
+      "source": "https://www.pexels.com/photo/elegant-fashion-portrait-in-studio-setting-31248943/",
+      "downloadCandidate": "https://images.pexels.com/photos/31248943/pexels-photo-31248943.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "fashion",
+      "filename": "golden-portrait.jpg",
+      "localPath": "assets/images/fashion/golden-portrait.jpg",
+      "photoId": 37851056,
+      "source": "https://www.pexels.com/photo/elegant-studio-portrait-of-a-fashion-model-37851056/",
+      "downloadCandidate": "https://images.pexels.com/photos/37851056/pexels-photo-37851056.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "travel",
+      "filename": "himalaya-cover.jpg",
+      "localPath": "assets/images/travel/himalaya-cover.jpg",
+      "photoId": 37159518,
+      "source": "https://www.pexels.com/photo/dramatic-himalayan-landscape-in-nepal-s-mountains-37159518/",
+      "downloadCandidate": "https://images.pexels.com/photos/37159518/pexels-photo-37159518.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "travel",
+      "filename": "mountain-peak.jpg",
+      "localPath": "assets/images/travel/mountain-peak.jpg",
+      "photoId": 25245173,
+      "source": "https://www.pexels.com/photo/mountain-in-himalayas-in-nepal-25245173/",
+      "downloadCandidate": "https://images.pexels.com/photos/25245173/pexels-photo-25245173.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "travel",
+      "filename": "annapurna-valley.jpg",
+      "localPath": "assets/images/travel/annapurna-valley.jpg",
+      "photoId": 25245176,
+      "source": "https://www.pexels.com/photo/a-view-of-the-mountains-and-valleys-in-nepal-25245176/",
+      "downloadCandidate": "https://images.pexels.com/photos/25245176/pexels-photo-25245176.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    {
+      "category": "travel",
+      "filename": "himalaya-trekking.jpg",
+      "localPath": "assets/images/travel/himalaya-trekking.jpg",
+      "photoId": 37105726,
+      "source": "https://www.pexels.com/photo/hiking-in-the-himalayas-scenic-mountain-adventure-37105726/",
+      "downloadCandidate": "https://images.pexels.com/photos/37105726/pexels-photo-37105726.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    }
+  ]
+}

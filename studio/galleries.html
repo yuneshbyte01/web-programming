@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="PixelVault photography studio and gallery frontend demonstration"
+    />
+    <title>Galleries | PixelVault</title>
+    <link
+      rel="stylesheet"
+      href="../assets/vendor/bootstrap/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-light">
+    <a
+      class="visually-hidden-focusable position-absolute top-0 start-0 bg-warning text-dark p-2"
+      href="#main"
+      >Skip to content</a
+    >
+    <header class="navbar bg-dark d-lg-none sticky-top" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a
+          class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+          href="../index.html"
+          ><i class="bi bi-aperture" aria-hidden="true"></i>
+          <span>Pixel<span class="text-warning">Vault</span></span></a
+        ><button
+          class="btn btn-outline-light"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#workspaceNav"
+          aria-controls="workspaceNav"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i> Menu
+        </button>
+      </div>
+    </header>
+    <div class="container-fluid">
+      <div class="row min-vh-100">
+        <aside class="col-lg-3 col-xl-2 p-0 bg-dark">
+          <div
+            class="offcanvas-lg offcanvas-start bg-dark text-white"
+            tabindex="-1"
+            id="workspaceNav"
+            aria-labelledby="workspaceLabel"
+            data-bs-theme="dark"
+          >
+            <div class="offcanvas-header">
+              <h2 class="h5 offcanvas-title" id="workspaceLabel">Workspace</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                data-bs-target="#workspaceNav"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body d-flex flex-column p-3 gap-4">
+              <div class="d-none d-lg-block">
+                <a
+                  class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+                  href="../index.html"
+                  ><i class="bi bi-aperture" aria-hidden="true"></i>
+                  <span>Pixel<span class="text-warning">Vault</span></span></a
+                >
+              </div>
+              <div>
+                <p
+                  class="small text-uppercase text-body-secondary fw-semibold mb-2"
+                >
+                  Workspace
+                </p>
+                <nav
+                  class="nav flex-column gap-1"
+                  aria-label="Studio navigation"
+                >
+                  <a class="nav-link text-white rounded-2" href="index.html"
+                    ><i class="bi bi-speedometer2" aria-hidden="true"></i>
+                    <span class="ms-2">Dashboard</span></a
+                  ><a class="nav-link text-white rounded-2" href="projects.html"
+                    ><i class="bi bi-folder" aria-hidden="true"></i>
+                    <span class="ms-2">Projects</span></a
+                  ><a
+                    class="nav-link bg-warning text-dark fw-semibold rounded-2"
+                    aria-current="page"
+                    href="galleries.html"
+                    ><i class="bi bi-images" aria-hidden="true"></i>
+                    <span class="ms-2">Galleries</span></a
+                  ><a class="nav-link text-white rounded-2" href="clients.html"
+                    ><i class="bi bi-people" aria-hidden="true"></i>
+                    <span class="ms-2">Clients</span></a
+                  ><a class="nav-link text-white rounded-2" href="bookings.html"
+                    ><i class="bi bi-calendar-event" aria-hidden="true"></i>
+                    <span class="ms-2">Bookings</span></a
+                  ><a class="nav-link text-white rounded-2" href="settings.html"
+                    ><i class="bi bi-gear" aria-hidden="true"></i>
+                    <span class="ms-2">Settings</span></a
+                  >
+                </nav>
+              </div>
+              <hr class="my-0" />
+              <a class="link-light text-decoration-none" href="../index.html"
+                ><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to
+                website</a
+              ><a
+                class="link-light text-decoration-none"
+                href="../client/index.html"
+                ><i class="bi bi-images" aria-hidden="true"></i> Client view</a
+              >
+              <p class="small text-body-secondary">
+                Static demonstration · No sign-in
+              </p>
+            </div>
+          </div>
+        </aside>
+        <main id="main" class="col-lg-9 col-xl-10 p-3 p-md-4 p-xl-5">
+          <div
+            class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"
+          >
+            <div>
+              <nav aria-label="Breadcrumb">
+                <ol class="breadcrumb small mb-2">
+                  <li class="breadcrumb-item">
+                    <a class="link-secondary" href="index.html">Workspace</a>
+                  </li>
+                  <li class="breadcrumb-item active" aria-current="page">
+                    Galleries
+                  </li>
+                </ol>
+              </nav>
+              <h1 class="display-5 fw-semibold mb-1">Galleries</h1>
+              <p class="text-body-secondary mb-0">
+                Ten sample collections across five projects.
+              </p>
+            </div>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-wedding-1.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/weddings/wedding-cover.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Wedding cover"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Aarav &amp; Priya · 2 images
+                  </p>
+                  <h2 class="h5">Wedding collection</h2>
+                  <a class="btn btn-dark" href="gallery-wedding-1.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-wedding-2.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/weddings/wedding-ceremony.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Wedding ceremony"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Aarav &amp; Priya · 2 images
+                  </p>
+                  <h2 class="h5">Ceremony &amp; details</h2>
+                  <a class="btn btn-dark" href="gallery-wedding-2.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-conference-1.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/events/conference-cover.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Conference cover"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Summit 2026 · 2 images
+                  </p>
+                  <h2 class="h5">Keynote &amp; audience</h2>
+                  <a class="btn btn-dark" href="gallery-conference-1.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-conference-2.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/events/conference-networking.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Conference networking"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Summit 2026 · 2 images
+                  </p>
+                  <h2 class="h5">Networking highlights</h2>
+                  <a class="btn btn-dark" href="gallery-conference-2.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-fashion-1.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/fashion/fashion-cover.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Fashion cover"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Golden Hour Editorial · 2 images
+                  </p>
+                  <h2 class="h5">Editorial portraits</h2>
+                  <a class="btn btn-dark" href="gallery-fashion-1.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-fashion-2.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/fashion/editorial-portrait.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Editorial portrait"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Golden Hour Editorial · 2 images
+                  </p>
+                  <h2 class="h5">Monochrome studies</h2>
+                  <a class="btn btn-dark" href="gallery-fashion-2.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-travel-1.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/travel/himalaya-cover.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Himalaya cover"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Himalayan Diaries · 2 images
+                  </p>
+                  <h2 class="h5">Mountain vistas</h2>
+                  <a class="btn btn-dark" href="gallery-travel-1.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-travel-2.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/travel/annapurna-valley.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Annapurna valley"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Himalayan Diaries · 2 images
+                  </p>
+                  <h2 class="h5">Travel moments</h2>
+                  <a class="btn btn-dark" href="gallery-travel-2.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-studio-1.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/studio/hero-camera.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Hero camera"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Behind the Lens · 2 images
+                  </p>
+                  <h2 class="h5">Studio equipment</h2>
+                  <a class="btn btn-dark" href="gallery-studio-1.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm overflow-hidden">
+                <a href="gallery-studio-2.html"
+                  ><div class="ratio ratio-4x3 bg-body-secondary">
+                    <img
+                      src="../assets/images/studio/studio-equipment.jpg"
+                      class="w-100 h-100 object-fit-cover"
+                      alt="Studio equipment"
+                      loading="lazy"
+                    /></div
+                ></a>
+                <div class="card-body">
+                  <p class="small text-body-secondary mb-1">
+                    Behind the Lens · 2 images
+                  </p>
+                  <h2 class="h5">Photographer at work</h2>
+                  <a class="btn btn-dark" href="gallery-studio-2.html"
+                    >View gallery</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+          <footer class="border-top pt-3 mt-5 small text-body-secondary">
+            PixelVault Studio · PRG 230 · Sample data only
+          </footer>
+        </main>
+      </div>
+    </div>
+    <script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

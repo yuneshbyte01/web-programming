@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="PixelVault photography studio and gallery frontend demonstration"
+    />
+    <title>Contact | PixelVault</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+    <a
+      class="visually-hidden-focusable position-absolute top-0 start-0 bg-warning text-dark p-2"
+      href="#main"
+      >Skip to content</a
+    >
+    <nav
+      class="navbar navbar-expand-lg bg-dark sticky-top"
+      data-bs-theme="dark"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+          href="index.html"
+          ><i class="bi bi-aperture" aria-hidden="true"></i>
+          <span>Pixel<span class="text-warning">Vault</span></span></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="features.html">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="galleries.html">Galleries</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <div class="d-flex gap-2 ms-lg-3 py-2 py-lg-0">
+            <a class="btn btn-warning" href="studio/index.html"
+              >Explore Studio</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main id="main" class="flex-grow-1">
+      <section class="container py-5">
+        <div class="mb-4">
+          <h1 class="display-5 fw-bold">Let’s talk photography</h1>
+          <p class="lead text-body-secondary">Explore a sample contact form.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="bg-dark text-white rounded-4 p-4">
+              <h2 class="h4">PixelVault Studio</h2>
+              <p>Photography workspace concept · Kathmandu, Nepal</p>
+              <p class="mb-0 text-white-50">
+                This page is a demonstration; messages are not delivered.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <form action="form-preview.html" method="get">
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="name"
+                      >Full name</label
+                    ><input
+                      class="form-control"
+                      id="name"
+                      type="text"
+                      placeholder="Your name"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="email"
+                      >Email</label
+                    ><input
+                      class="form-control"
+                      id="email"
+                      type="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="message"
+                      >Message</label
+                    ><textarea
+                      class="form-control"
+                      id="message"
+                      rows="4"
+                      required
+                    ></textarea>
+                  </div>
+                  <button class="btn btn-warning" type="submit">
+                    Preview message
+                  </button>
+                  <p class="small text-body-secondary mt-3 mb-0">
+                    Demo only. No information is transmitted or stored.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-dark text-white py-4 mt-auto" data-bs-theme="dark">
+      <div
+        class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3"
+      >
+        <div>
+          <a
+            class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+            href="index.html"
+            ><i class="bi bi-aperture" aria-hidden="true"></i>
+            <span>Pixel<span class="text-warning">Vault</span></span></a
+          >
+          <div class="small text-body-secondary">
+            Capture. Organize. Deliver.
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="link-light" href="about.html">About</a
+          ><a class="link-light" href="contact.html">Contact</a
+          ><a class="link-light" href="register.html">Register studio</a>
+        </div>
+        <small class="text-body-secondary"
+          >© 2026 PixelVault · PRG 230 demo</small
+        >
+      </div>
+    </footer>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="PixelVault photography studio and gallery frontend demonstration"
+    />
+    <title>Keynote &amp; audience | PixelVault</title>
+    <link
+      rel="stylesheet"
+      href="../assets/vendor/bootstrap/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a
+      class="visually-hidden-focusable position-absolute top-0 start-0 bg-warning text-dark p-2"
+      href="#main"
+      >Skip to content</a
+    >
+    <nav
+      class="navbar navbar-expand-lg bg-white border-bottom sticky-top"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+          href="../index.html"
+          ><i class="bi bi-aperture" aria-hidden="true"></i>
+          <span>Pixel<span class="text-body">Vault</span></span></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Collections</a>
+            </li>
+          </ul>
+          <div class="d-flex gap-2 ms-lg-3 py-2 py-lg-0">
+            <a class="btn btn-outline-dark" href="../galleries.html"
+              >Public galleries</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main id="main" class="flex-grow-1">
+      <section class="bg-light border-bottom py-4">
+        <div class="container">
+          <a class="link-dark" href="project-conference.html"
+            ><i class="bi bi-arrow-left" aria-hidden="true"></i> Summit 2026</a
+          >
+          <h1 class="display-5 fw-bold mt-3">Keynote &amp; audience</h1>
+          <p class="text-body-secondary">
+            2 sample images · Select an image for a larger view
+          </p>
+        </div>
+      </section>
+      <section class="container py-5">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-2 g-4">
+          <div class="col">
+            <article class="card h-100 shadow-sm overflow-hidden">
+              <button
+                class="btn p-0 border-0 rounded-0 w-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#photo1"
+                aria-label="Preview Conference Cover"
+              >
+                <div class="ratio ratio-4x3 bg-body-secondary">
+                  <img
+                    src="../assets/images/events/conference-cover.jpg"
+                    class="w-100 h-100 object-fit-cover"
+                    alt="Conference cover"
+                    loading="lazy"
+                  />
+                </div>
+              </button>
+              <div
+                class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2"
+              >
+                <h2 class="h6 mb-0">Conference Cover</h2>
+                <a
+                  class="btn btn-outline-dark btn-sm"
+                  href="../assets/images/events/conference-cover.jpg"
+                  download
+                  ><i class="bi bi-download" aria-hidden="true"></i> Download</a
+                >
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card h-100 shadow-sm overflow-hidden">
+              <button
+                class="btn p-0 border-0 rounded-0 w-100"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#photo2"
+                aria-label="Preview Conference Speaker"
+              >
+                <div class="ratio ratio-4x3 bg-body-secondary">
+                  <img
+                    src="../assets/images/events/conference-speaker.jpg"
+                    class="w-100 h-100 object-fit-cover"
+                    alt="Conference speaker"
+                    loading="lazy"
+                  />
+                </div>
+              </button>
+              <div
+                class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2"
+              >
+                <h2 class="h6 mb-0">Conference Speaker</h2>
+                <a
+                  class="btn btn-outline-dark btn-sm"
+                  href="../assets/images/events/conference-speaker.jpg"
+                  download
+                  ><i class="bi bi-download" aria-hidden="true"></i> Download</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <div
+        class="modal fade"
+        id="photo1"
+        tabindex="-1"
+        aria-labelledby="photo1Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="photo1Label">
+                Conference Cover
+              </h2>
+              <button
+                class="btn-close"
+                data-bs-dismiss="modal"
+                type="button"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body p-2 text-center">
+              <img
+                class="img-fluid"
+                src="../assets/images/events/conference-cover.jpg"
+                alt="Conference Cover"
+              />
+            </div>
+            <div class="modal-footer">
+              <a
+                class="btn btn-outline-dark btn-sm"
+                href="../assets/images/events/conference-cover.jpg"
+                download
+                ><i class="bi bi-download" aria-hidden="true"></i> Download</a
+              ><button
+                class="btn btn-secondary"
+                type="button"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="photo2"
+        tabindex="-1"
+        aria-labelledby="photo2Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="photo2Label">
+                Conference Speaker
+              </h2>
+              <button
+                class="btn-close"
+                data-bs-dismiss="modal"
+                type="button"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body p-2 text-center">
+              <img
+                class="img-fluid"
+                src="../assets/images/events/conference-speaker.jpg"
+                alt="Conference Speaker"
+              />
+            </div>
+            <div class="modal-footer">
+              <a
+                class="btn btn-outline-dark btn-sm"
+                href="../assets/images/events/conference-speaker.jpg"
+                download
+                ><i class="bi bi-download" aria-hidden="true"></i> Download</a
+              ><button
+                class="btn btn-secondary"
+                type="button"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-dark text-white py-4 mt-auto" data-bs-theme="dark">
+      <div
+        class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3"
+      >
+        <div>
+          <a
+            class="navbar-brand fw-bold d-inline-flex align-items-center gap-2"
+            href="../index.html"
+            ><i class="bi bi-aperture" aria-hidden="true"></i>
+            <span>Pixel<span class="text-warning">Vault</span></span></a
+          >
+          <div class="small text-body-secondary">
+            Capture. Organize. Deliver.
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="link-light" href="../about.html">About</a
+          ><a class="link-light" href="../contact.html">Contact</a
+          ><a class="link-light" href="../register.html">Register studio</a>
+        </div>
+        <small class="text-body-secondary"
+          >© 2026 PixelVault · PRG 230 demo</small
+        >
+      </div>
+    </footer>
+    <script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
